@@ -1,0 +1,4 @@
+Database schema migrations for Products API are managed with Alembic.
+
+Run from the project root:
+  alembic -c development.ini upgrade head
